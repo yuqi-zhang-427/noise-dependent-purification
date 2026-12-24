@@ -1,0 +1,120 @@
+import ProjectedPurification
+
+/-!
+# ProjectedPurification.AxiomCheck
+
+Prints the exact Lean 4 axiom dependencies for all 94 headline propositions across the eight
+thematic domains of `ProjectedPurification`. Every proposition must depend exclusively on the
+standard foundational axioms `{propext, Classical.choice, Quot.sound}` with no `sorryAx` and no
+custom axioms.
+-/
+
+-- Domain 1: ProjectedPurification.WelchGeometry (13 propositions)
+#print axioms ProjectedPurification.cauchy_schwarz_sum_sq
+#print axioms ProjectedPurification.cauchy_schwarz_sum_sq_eq_iff
+#print axioms ProjectedPurification.welch_frame_lower_bound
+#print axioms ProjectedPurification.welch_equality_iff_tight_frame
+#print axioms ProjectedPurification.welch_compression_ratio_form
+#print axioms ProjectedPurification.weighted_overlap_gain_conservation
+#print axioms ProjectedPurification.double_avg_gain_variance_duality
+#print axioms ProjectedPurification.double_avg_weighted_overlap_conservation
+#print axioms ProjectedPurification.mean_le_localizationRatio
+#print axioms ProjectedPurification.localizationRatio_le_max
+#print axioms ProjectedPurification.localizationRatio_le_one
+#print axioms ProjectedPurification.localizationRatio_eq_one_iff_binary
+#print axioms ProjectedPurification.binary_positive_mass_has_exact_collision
+
+-- Domain 2: ProjectedPurification.GainPurityStability (10 propositions)
+#print axioms ProjectedPurification.snr_linear_amplification
+#print axioms ProjectedPurification.signalWeight_strictMono
+#print axioms ProjectedPurification.branchPurityTwoStage_strictMono
+#print axioms ProjectedPurification.self_purification_iff_gain_gt_one
+#print axioms ProjectedPurification.noise_amplification_iff_gain_lt_one
+#print axioms ProjectedPurification.branchPurityTwoStage_at_zero
+#print axioms ProjectedPurification.branchPurityTwoStage_lt_ceiling
+#print axioms ProjectedPurification.local_noise_normalization_stability
+#print axioms ProjectedPurification.purity_lipschitz_two
+#print axioms ProjectedPurification.late_ancilla_gain_contraction
+
+-- Domain 3: ProjectedPurification.PurificationAndLocation (25 propositions)
+#print axioms ProjectedPurification.psi_exact_rational_identity
+#print axioms ProjectedPurification.psi_tangent_gap_nonneg
+#print axioms ProjectedPurification.bornAvg_exact_boost_identity
+#print axioms ProjectedPurification.bornAvg_ge_flat
+#print axioms ProjectedPurification.bornAvg_eq_flat_iff_constant
+#print axioms ProjectedPurification.bornAvg_tv_lower_bound
+#print axioms ProjectedPurification.bornAvg_var_lower_bound
+#print axioms ProjectedPurification.bornAvg_var_upper_bound
+#print axioms ProjectedPurification.bornAvg_universal_upper_bound
+#print axioms ProjectedPurification.two_copy_match_rate_exact
+#print axioms ProjectedPurification.two_copy_matched_purity_exact
+#print axioms ProjectedPurification.two_copy_matched_boost_exact
+#print axioms ProjectedPurification.matchedPurityWeight_strictMono
+#print axioms ProjectedPurification.bornAvg_signalWeight_conserved
+#print axioms ProjectedPurification.bornAvg_boost_eq_signalWeight_var
+#print axioms ProjectedPurification.two_copy_minus_born_covariance_identity
+#print axioms ProjectedPurification.two_copy_data_only_noise_zero_response
+#print axioms ProjectedPurification.two_copy_antimonotone_suppresses
+#print axioms ProjectedPurification.two_copy_strictly_dominates_born_unconditional
+#print axioms ProjectedPurification.iso_variance_two_copy_invariance
+#print axioms ProjectedPurification.iso_variance_born_separation_witness
+#print axioms ProjectedPurification.twin_copy_swap_mismatch_bound
+#print axioms ProjectedPurification.same_state_three_sign_location_witness
+#print axioms ProjectedPurification.traceless_block_joint_data_conservation
+#print axioms ProjectedPurification.joint_dominates_data_only_arbitrary_mixed_state
+
+-- Domain 4: ProjectedPurification.LowGainBounds (7 propositions)
+#print axioms ProjectedPurification.near_null_signalWeight_bound
+#print axioms ProjectedPurification.low_gain_trace_distance_bound
+#print axioms ProjectedPurification.near_null_quadratic_purity_collapse
+#print axioms ProjectedPurification.high_gain_threshold_iff
+#print axioms ProjectedPurification.high_gain_threshold_lower_bound
+#print axioms ProjectedPurification.markov_high_gain_fraction_bound
+#print axioms ProjectedPurification.high_gain_branch_fraction_bound
+
+-- Domain 5: ProjectedPurification.EffectiveDepthMargin (14 propositions)
+#print axioms ProjectedPurification.noisy_hs_margin_factorization
+#print axioms ProjectedPurification.noisy_hs_margin_equal_gain
+#print axioms ProjectedPurification.simplex_margin_upper_bound
+#print axioms ProjectedPurification.noise_extinction_threshold
+#print axioms ProjectedPurification.simplex_capacity_ceiling
+#print axioms ProjectedPurification.effectiveDepthMargin_at_zero
+#print axioms ProjectedPurification.optimalDepthOffset_pos
+#print axioms ProjectedPurification.effectiveDepthMargin_at_xstar
+#print axioms ProjectedPurification.effectiveDepthMargin_lt_peak_of_ne
+#print axioms ProjectedPurification.effectiveDepthMargin_le_peak
+#print axioms ProjectedPurification.effectiveDepthMargin_strictMono_left
+#print axioms ProjectedPurification.effectiveDepthMargin_strictAnti_right
+#print axioms ProjectedPurification.physical_purity_lower_bound
+#print axioms ProjectedPurification.physical_renyi2_upper_bound
+
+-- Domain 6: ProjectedPurification.ScalingRegimes (9 propositions)
+#print axioms ProjectedPurification.extremal_gain_range
+#print axioms ProjectedPurification.extremal_subspace_infidelity_exp
+#print axioms ProjectedPurification.null_space_dimension_fraction
+#print axioms ProjectedPurification.haarGainVariance_pos
+#print axioms ProjectedPurification.haarGainVariance_lt_inv_pow
+#print axioms ProjectedPurification.haarGainVariance_ge_lower
+#print axioms ProjectedPurification.lightcone_decoupling_invariance
+#print axioms ProjectedPurification.lightcone_variance_strict_dominance
+#print axioms ProjectedPurification.lightcone_variance_exp_ratio
+
+-- Domain 7: ProjectedPurification.LocalNoiseAsymptotics (7 propositions)
+#print axioms ProjectedPurification.branchBiasVariance_parseval
+#print axioms ProjectedPurification.twoDesign_fault_bias_exact
+#print axioms ProjectedPurification.twoDesign_fault_bias_max_mixed
+#print axioms ProjectedPurification.twoDesign_fault_bias_pure
+#print axioms ProjectedPurification.twoDesign_fault_bias_double_suppression
+#print axioms ProjectedPurification.bornAvg_gmin_upper_bound
+#print axioms ProjectedPurification.bornAvg_zero_gain_split_identity
+
+-- Domain 8: ProjectedPurification.PackingRateBounds (9 propositions)
+#print axioms ProjectedPurification.magicDepthMargin_clifford_zero
+#print axioms ProjectedPurification.magicDepthMargin_strictMono_NT
+#print axioms ProjectedPurification.critical_magic_threshold_iff
+#print axioms ProjectedPurification.unified_noise_ceiling
+#print axioms ProjectedPurification.cap_covering_exponential_lower_bound
+#print axioms ProjectedPurification.geometric_packing_excess_lower_bound
+#print axioms ProjectedPurification.geometric_packing_excess_upper_bound
+#print axioms ProjectedPurification.disjoint_balls_of_sep
+#print axioms ProjectedPurification.ball_subset_enclosing_ball

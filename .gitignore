@@ -1,0 +1,16 @@
+# Generated figures (reproduced via analysis/reproduce_figures.py)
+figures/
+
+# Lean 4 build cache and downloaded dependencies
+formal/.lake/
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# OS metadata
+.DS_Store
