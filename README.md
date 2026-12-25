@@ -1,13 +1,6 @@
 # Noise-Dependent Purification in Projected Quantum Ensembles
 
-Official data, numerical analysis, figure reproduction scripts, and machine-checked Lean 4 formal verification suite accompanying:
-
-> **Noise-Dependent Purification in Projected Quantum Ensembles**  
-> Yuqi Zhang and Qiang Guan\*  
-> Department of Computer Science, Kent State University, Kent, Ohio 44242, USA  
-> *Preprint:* [arXiv:2612.38753](https://arxiv.org/abs/2612.38753) | *Correspondence:* `qguan@kent.edu`
-
----
+Experimental datasets, numerical verification and figure reproduction scripts, and Lean 4 formal proofs for *Noise-Dependent Purification in Projected Quantum Ensembles* ([arXiv:2612.38753](https://arxiv.org/abs/2612.38753)).
 
 ## Overview
 
