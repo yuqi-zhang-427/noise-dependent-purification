@@ -17,7 +17,7 @@ This repository contains the experimental datasets, numerical verification and f
 ```text
 .
 ├── README.md                                 # Project overview and reproduction guide
-├── LICENSE                                   # MIT (code/proofs) + CC-BY-4.0 (data)
+├── LICENSE                                   # MIT License
 ├── requirements.txt                          # Minimal Python dependencies
 ├── verify_all.sh                             # End-to-end verification & figure runner
 ├── data/
@@ -95,8 +95,7 @@ The Lean 4 library `ProjectedPurification` mechanically verifies the complete al
 
 ## License
 
-- **Code and Lean 4 formal proofs** (`analysis/`, `formal/`, `verify_all.sh`): [MIT License](LICENSE).
-- **Experimental hardware datasets** (`data/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+This repository is licensed under the [MIT License](LICENSE).
 
 ---
 
